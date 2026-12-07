@@ -1,7 +1,9 @@
 export const profile = {
   name: 'Aman Kumar',
   email: 'amantakiyar98@gmail.com',
-  phone: '9888129610',
+  phone: '+91 98881 29610',
+  phoneHref: '+919888129610',
+  rightToWork: 'Full right to work in the UK — no sponsorship required',
   location: 'Wolverhampton, West Midlands, UK',
   github: 'https://github.com/ak4691198-cpu',
   githubUser: 'ak4691198-cpu',
@@ -52,24 +54,24 @@ export const skills = [
 
 export const experience = [
   {
-    company: 'Klynetech', role: 'Frontend & WordPress Developer', years: '2022 — 2026', length: '4 years',
+    company: 'Klynetech', role: 'Frontend & WordPress Developer', years: '2022 – Present', length: '4+ years',
     points: [
       'Developed and maintained responsive WordPress websites across industries.',
       'Converted Figma and PSD designs into pixel-accurate, mobile-friendly pages.',
       'Customised themes and templates, including ACF and Custom Post Types.',
-      'Worked directly with clients to understand and deliver requirements.',
+      'Worked directly with clients to gather requirements and deliver on brief.',
     ],
   },
   {
-    company: 'CybernauticsTech', role: 'Frontend & WordPress Developer', years: '2021 — 2022', length: '1 year',
+    company: 'CybernauticsTech', role: 'Frontend & WordPress Developer', years: '2021 – 2022', length: '1 year',
     points: [
       'Built responsive layouts with HTML, CSS, JavaScript and Bootstrap.',
-      'Turned design concepts into functional pages and customised WP themes.',
+      'Turned design concepts into functional pages and customised WordPress themes.',
       'Maintained sites and tested across browsers and devices.',
     ],
   },
   {
-    company: 'Orion eSolutions', role: 'Junior Web Developer', years: '2018 — 2021', length: '3 years',
+    company: 'Orion eSolutions', role: 'Junior Web Developer', years: '2018 – 2021', length: '3 years',
     points: [
       'Built responsive pages using HTML5, CSS3 and Bootstrap.',
       'Developed web app interfaces with Angular and React JS.',
@@ -82,5 +84,5 @@ export const experience = [
 
 export const strengths = [
   'Client communication', 'Problem-solving', 'Team collaboration', 'Time management',
-  'Attention to detail', 'Requirement gathering', 'AI-assisted development',
+  'Attention to detail', 'Requirements gathering', 'AI-assisted development',
 ]

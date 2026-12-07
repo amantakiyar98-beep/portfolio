@@ -1,4 +1,4 @@
-import { marqueeItems } from '../data.js'
+import { marqueeItems, profile } from '../data.js'
 
 export default function Hero() {
   const loop = [...marqueeItems, ...marqueeItems]
@@ -6,13 +6,16 @@ export default function Hero() {
     <section className="hero2" id="top">
       <div className="wrap hero2-grid">
         <div className="hero2-text">
-          <span className="chip"><span className="live" /> Available for freelance &amp; full-time roles</span>
+          <div className="chips">
+            <span className="chip"><span className="live" /> <span className="lg">Available for permanent, contract &amp; freelance roles</span><span className="sm">Open to new roles</span></span>
+            <span className="chip rtw"><span aria-hidden="true">✓</span> <span className="lg">{profile.rightToWork}</span><span className="sm">Full UK right to work</span></span>
+          </div>
           <p className="hello">Hello, I'm</p>
           <h1>Aman Kumar</h1>
           <h2 className="role-line">Frontend &amp; <span>WordPress</span> Developer</h2>
           <p className="intro">
             Based in Wolverhampton, UK. I turn Figma designs into fast, responsive and pixel-perfect
-            websites — with 8 years of experience helping businesses grow online.
+            websites, with eight years of experience helping businesses grow online.
           </p>
           <div className="hero2-btns">
             <a href="#work" className="pill"><span>View my work ↓</span></a>

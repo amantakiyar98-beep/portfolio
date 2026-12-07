@@ -6,8 +6,11 @@ const initials = (name) => {
 }
 
 export default function Experience() {
-  const first = experience[experience.length - 1].years.split('—')[0].trim()
-  const last = experience[0].years.split('—').pop().trim()
+  // years look like "2018 – 2021" or "2022 – Present"
+  const parts = (y) => y.split(/[–—-]/).map((s) => s.trim())
+  const first = parts(experience[experience.length - 1].years)[0]
+  const end = parts(experience[0].years).pop()
+  const last = /present/i.test(end) ? new Date().getFullYear() : end
 
   return (
     <section id="experience">

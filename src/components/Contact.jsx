@@ -15,7 +15,7 @@ const icons = {
 export default function Contact() {
   const cards = [
     { key: 'mail', label: 'Email', value: profile.email, href: `mailto:${profile.email}` },
-    { key: 'phone', label: 'Phone', value: profile.phone, href: `tel:${profile.phone}` },
+    { key: 'phone', label: 'Phone', value: profile.phone, href: `tel:${profile.phoneHref}` },
     { key: 'github', label: 'GitHub', value: `@${profile.githubUser}`, href: profile.github, ext: true },
     { key: 'pin', label: 'Location', value: profile.location },
   ]
@@ -51,6 +51,7 @@ export default function Contact() {
               <a href="#top" className="logo"><i>AK</i> {profile.name}</a>
               <p>Frontend &amp; WordPress Developer turning Figma designs into fast, pixel-perfect websites.</p>
               <span className="foot-status"><span className="live" /> Available for new projects</span>
+              <span className="foot-rtw"><span aria-hidden="true">✓</span> {profile.rightToWork}</span>
             </div>
             <nav className="foot-links" aria-label="Footer">
               {navLinks.map((l) => <a key={l.href} href={l.href}>{l.label}</a>)}

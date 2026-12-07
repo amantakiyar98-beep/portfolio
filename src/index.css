@@ -428,3 +428,13 @@ a.c-box:hover .c-arrow{opacity:1;transform:rotate(45deg)}
   header .pill{display:none}
   .hero2-btns{gap:10px}.hero2-btns .pill{padding:12px 16px;font-size:.84rem}
 }
+
+/* hero chips + right to work */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip.rtw{background:var(--ink);color:#fff;border-color:var(--ink);padding-left:12px}
+.chip.rtw>span[aria-hidden]{color:var(--lime);font-weight:700}
+.foot-rtw{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:.82rem;color:#d8d8d8}
+.foot-rtw span{color:var(--lime);font-weight:700}
+@media (max-width:700px){.chip{font-size:.8rem}}
+.chip .sm{display:none}
+@media (max-width:700px){.chip .lg{display:none}.chip .sm{display:inline}}
