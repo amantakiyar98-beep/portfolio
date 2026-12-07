@@ -1,24 +1,7 @@
 import { useEffect, useState } from 'react'
 import { navLinks } from '../data.js'
 
-function useUkTime() {
-  const get = () => {
-    const now = new Date()
-    const time = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit' }).format(now)
-    const tz = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', timeZoneName: 'short' })
-      .formatToParts(now).find((p) => p.type === 'timeZoneName')?.value || 'GMT'
-    return { time, tz }
-  }
-  const [t, setT] = useState(get)
-  useEffect(() => {
-    const id = setInterval(() => setT(get()), 30000)
-    return () => clearInterval(id)
-  }, [])
-  return t
-}
-
 export default function Header() {
-  const { time, tz } = useUkTime()
   const [solid, setSolid] = useState(false)
   const [hidden, setHidden] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -44,8 +27,7 @@ export default function Header() {
             {navLinks.map((l) => <a key={l.href} href={l.href}>{l.label}</a>)}
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 18 }}>
-            <div className="clock">Wolverhampton, UK<br /><b>{time}</b> {tz}</div>
-            <a href="#contact" className="pill" data-cursor="Hello!"><span>Let's talk ↗</span></a>
+            <a href="#contact" className="pill"><span>Let's talk ↗</span></a>
             <button className="menu-btn" aria-label="Open menu" onClick={() => setMenuOpen(true)}>☰</button>
           </div>
         </nav>

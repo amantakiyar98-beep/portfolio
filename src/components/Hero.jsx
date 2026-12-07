@@ -24,7 +24,7 @@ export default function Hero() {
           <div className="hero2-stats">
             <div><b>8+</b><small>Years' experience</small></div>
             <div><b>3</b><small>Companies</small></div>
-            <div><b>9</b><small>Live projects</small></div>
+            <div><b>{profile.liveProjects}</b><small>Live projects</small></div>
           </div>
         </div>
         <div className="hero2-photo">
