@@ -1,6 +1,9 @@
 import { projects } from '../data.js'
+import useCarousel, { SliderNav } from '../useCarousel.jsx'
 
 export default function Projects() {
+  const { ref, active, onScroll, goTo } = useCarousel(projects.length)
+
   return (
     <section id="work" style={{ paddingTop: 40 }}>
       <div className="wrap">
@@ -11,7 +14,7 @@ export default function Projects() {
           </div>
           <p>A selection of live websites I've developed. Click any project to visit the site.</p>
         </div>
-        <div className="proj-grid">
+        <div className="proj-grid" ref={ref} onScroll={onScroll}>
           {projects.map((p) => (
             <a key={p.url} className="proj rv" href={p.url} target="_blank" rel="noopener noreferrer">
               <div className="proj-img">
@@ -26,6 +29,7 @@ export default function Projects() {
             </a>
           ))}
         </div>
+        <SliderNav count={projects.length} active={active} goTo={goTo} />
       </div>
     </section>
   )

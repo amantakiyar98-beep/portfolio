@@ -33,10 +33,10 @@ export const projects = [
 ]
 
 export const services = [
-  { title: 'WordPress Development', desc: 'Custom themes, child themes, templates, ACF and Custom Post Types — easy for your team to manage.' },
-  { title: 'Figma to Website', desc: 'Pixel-accurate conversion of Figma and PSD designs into responsive, production-ready pages.' },
-  { title: 'E-commerce', desc: 'WooCommerce and Shopify customisation — product pages, layouts and smoother checkout journeys.' },
-  { title: 'Care & Maintenance', desc: 'Updates, layout fixes and cross-browser testing to keep your website running smoothly.' },
+  { title: 'WordPress Development', icon: 'wp', desc: 'Custom themes, child themes, templates, ACF and Custom Post Types — easy for your team to manage.', tags: ['Custom themes', 'ACF', 'CPT', 'Gutenberg'] },
+  { title: 'Figma to Website', icon: 'figma', desc: 'Pixel-accurate conversion of Figma and PSD designs into responsive, production-ready pages.', tags: ['Figma', 'PSD', 'Responsive', 'Pixel-perfect'] },
+  { title: 'E-commerce', icon: 'cart', desc: 'WooCommerce and Shopify customisation — product pages, layouts and smoother checkout journeys.', tags: ['WooCommerce', 'Shopify', 'Checkout'] },
+  { title: 'Care & Maintenance', icon: 'care', desc: 'Updates, layout fixes and cross-browser testing to keep your website running smoothly.', tags: ['Updates', 'Bug fixes', 'Testing'] },
 ]
 
 export const skills = [
@@ -52,7 +52,7 @@ export const skills = [
 
 export const experience = [
   {
-    company: 'Klynetech', role: 'Frontend & WordPress Developer', years: '2020 — 2024', length: '4 years',
+    company: 'Klynetech', role: 'Frontend & WordPress Developer', years: '2022 — 2026', length: '4 years',
     points: [
       'Developed and maintained responsive WordPress websites across industries.',
       'Converted Figma and PSD designs into pixel-accurate, mobile-friendly pages.',
@@ -61,7 +61,7 @@ export const experience = [
     ],
   },
   {
-    company: 'CybernauticsTech', role: 'Frontend & WordPress Developer', years: '2019 — 2020', length: '1 year',
+    company: 'CybernauticsTech', role: 'Frontend & WordPress Developer', years: '2021 — 2022', length: '1 year',
     points: [
       'Built responsive layouts with HTML, CSS, JavaScript and Bootstrap.',
       'Turned design concepts into functional pages and customised WP themes.',
@@ -69,9 +69,11 @@ export const experience = [
     ],
   },
   {
-    company: 'Orion eSolutions', role: 'Junior Web Developer', years: '2016 — 2019', length: '3 years',
+    company: 'Orion eSolutions', role: 'Junior Web Developer', years: '2018 — 2021', length: '3 years',
     points: [
       'Built responsive pages using HTML5, CSS3 and Bootstrap.',
+      'Developed web app interfaces with Angular and React JS.',
+      'Built hybrid mobile app screens with Ionic.',
       'Assisted with WordPress development and theme customisation.',
       'Supported senior developers on client projects.',
     ],

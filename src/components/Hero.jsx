@@ -25,7 +25,7 @@ export default function Hero() {
           </div>
         </div>
         <div className="hero2-photo">
-          <div className="ph"><img src="images/aman.jpg" alt="Portrait of Aman Kumar" /></div>
+          <div className="ph"><img src="images/aman.webp" alt="Portrait of Aman Kumar" /></div>
           <div className="tagcard t1"><b>WordPress</b><small>Theme development</small></div>
           <div className="tagcard t2"><b>Figma → Web</b><small>Pixel-perfect</small></div>
         </div>
