@@ -13,7 +13,7 @@ const icons = {
 
 export default function Contact() {
   const cards = [
-    { key: 'mail', label: 'Email', value: profile.email, href: `mailto:${profile.email}` },
+    { key: 'mail', label: 'Email', value: profile.email, href: `mailto:${profile.email}`, noHover: true },
     { key: 'phone', label: 'Phone', value: profile.phone, href: `tel:${profile.phoneHref}` },
     { key: 'pin', label: 'Location', value: profile.location },
   ]
@@ -36,7 +36,7 @@ export default function Contact() {
               </>
             )
             return c.href ? (
-              <a key={c.key} className="c-box" href={c.href} {...(c.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{inner}</a>
+              <a key={c.key} className={`c-box${c.noHover ? ' no-hover' : ''}`} href={c.href} {...(c.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{inner}</a>
             ) : (
               <div key={c.key} className="c-box">{inner}</div>
             )
