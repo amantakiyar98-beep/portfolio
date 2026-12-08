@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { experience, projects, profile } from '../data.js'
+import { experience, projects, profile, education } from '../data.js'
 
 // [word] = highlighted in blue
 const TEXT =
@@ -47,6 +47,7 @@ export default function About() {
     { k: 'Right to work', v: 'Full right to work in the UK', ok: true },
     { k: 'Open to', v: 'Permanent, contract & freelance' },
     { k: 'Experience', v: `${years}+ years · ${experience.length} companies` },
+    { k: 'Education', v: `${education.degree} · ${education.institution}, ${education.year}` },
     { k: 'Live websites', v: `${profile.liveProjects} delivered · ${projects.length} featured below` },
   ]
 

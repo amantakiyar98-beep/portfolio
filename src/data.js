@@ -87,3 +87,9 @@ export const strengths = [
   'Client communication', 'Problem-solving', 'Team collaboration', 'Time management',
   'Attention to detail', 'Requirements gathering', 'AI-assisted development',
 ]
+
+export const education = {
+  degree: 'BA',
+  institution: 'Sabarmati University',
+  year: '2020',
+}
