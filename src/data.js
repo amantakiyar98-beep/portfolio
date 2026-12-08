@@ -55,12 +55,19 @@ export const skills = [
 
 export const experience = [
   {
-    company: 'Klynetech', role: 'Frontend & WordPress Developer', years: '2022 – Present', length: '4+ years',
+    company: 'Klynetech', role: 'Frontend & WordPress Developer', years: '2024 – Present', length: '2 years',
     points: [
       'Developed and maintained responsive WordPress websites across industries.',
       'Converted Figma and PSD designs into pixel-accurate, mobile-friendly pages.',
-      'Customised themes and templates, including ACF and Custom Post Types.',
       'Worked directly with clients to gather requirements and deliver on brief.',
+    ],
+  },
+  {
+    company: 'Infino', role: 'Frontend & WordPress Developer', years: '2022 – 2024', length: '2 years',
+    points: [
+      'Built responsive WordPress websites from Figma and PSD designs.',
+      'Customised themes and templates, including ACF and Custom Post Types.',
+      'Tested sites across browsers and devices before launch.',
     ],
   },
   {
